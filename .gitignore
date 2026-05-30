@@ -1,0 +1,14 @@
+# Local secrets
+.env
+
+# Generated logs
+backend/logs/agent_logs.json
+
+# Python cache / virtual envs
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit local state
+.streamlit/

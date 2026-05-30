@@ -1,0 +1,76 @@
+services:
+
+  backend:
+    build:
+      context: ./backend
+
+    container_name: refund-agent-backend
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      # LLM configuration
+      LLM_PROVIDER: ${LLM_PROVIDER:-groq}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      MODEL_NAME: ${MODEL_NAME:-llama-3.1-8b-instant}
+
+      # Logging
+      LOG_FILE: /app/logs/agent_logs.json
+
+      # Python runtime
+      PYTHONUNBUFFERED: 1
+
+    volumes:
+      # Synthetic CRM + policy data
+      - ./backend/data:/app/data
+
+      # Persistent reasoning logs
+      - ./backend/logs:/app/logs
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health').read()"
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+    networks:
+      - refund-network
+
+
+  frontend:
+    build:
+      context: ./frontend
+
+    container_name: refund-agent-frontend
+
+    ports:
+      - "8501:8501"
+
+    environment:
+      BACKEND_URL: http://backend:8000
+      PYTHONUNBUFFERED: 1
+
+    depends_on:
+      backend:
+        condition: service_healthy
+
+    restart: unless-stopped
+
+    networks:
+      - refund-network
+
+
+networks:
+  refund-network:
+    driver: bridge

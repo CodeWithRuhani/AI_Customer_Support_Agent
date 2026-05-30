@@ -1,0 +1,274 @@
+{
+  "customers": [
+    {
+      "customer_id": "C001",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "orders": [
+        {
+          "order_id": "1001",
+          "item": "Stainless Steel Blender",
+          "amount": 79.99,
+          "status": "Delivered",
+          "delivery_date": "2026-05-15",
+          "final_sale": false,
+          "condition_reported": "Arrived with cracked jar"
+        }
+      ]
+    },
+    {
+      "customer_id": "C002",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "orders": [
+        {
+          "order_id": "1002",
+          "item": "Wireless Headphones",
+          "amount": 149.0,
+          "status": "Delivered",
+          "delivery_date": "2025-11-20",
+          "final_sale": false,
+          "condition_reported": "Changed my mind"
+        }
+      ]
+    },
+    {
+      "customer_id": "C003",
+      "name": "Daniel Okafor",
+      "email": "daniel.okafor@example.com",
+      "orders": [
+        {
+          "order_id": "1003",
+          "item": "Smart Watch Series 5",
+          "amount": 299.99,
+          "status": "Delivered",
+          "delivery_date": "2026-05-10",
+          "final_sale": false,
+          "condition_reported": "Screen is defective"
+        }
+      ]
+    },
+    {
+      "customer_id": "C004",
+      "name": "Mei Lin Chen",
+      "email": "mei.chen@example.com",
+      "orders": [
+        {
+          "order_id": "1004",
+          "item": "Bluetooth Speaker",
+          "amount": 59.5,
+          "status": "Shipped",
+          "delivery_date": "2026-05-22",
+          "final_sale": false,
+          "condition_reported": "None"
+        }
+      ]
+    },
+    {
+      "customer_id": "C005",
+      "name": "Sofia Garcia",
+      "email": "sofia.garcia@example.com",
+      "orders": [
+        {
+          "order_id": "1005",
+          "item": "Clearance Phone Case (Final Sale)",
+          "amount": 12.99,
+          "status": "Delivered",
+          "delivery_date": "2026-05-18",
+          "final_sale": true,
+          "condition_reported": "Color not as expected"
+        }
+      ]
+    },
+    {
+      "customer_id": "C006",
+      "name": "James Whitfield",
+      "email": "james.whitfield@example.com",
+      "orders": [
+        {
+          "order_id": "1006",
+          "item": "Discounted Earbuds (Final Sale)",
+          "amount": 24.99,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-12",
+          "final_sale": true,
+          "condition_reported": "One earbud not working"
+        }
+      ]
+    },
+    {
+      "customer_id": "C007",
+      "name": "Fatima Al-Sayed",
+      "email": "fatima.alsayed@example.com",
+      "orders": [
+        {
+          "order_id": "1007",
+          "item": "Air Purifier",
+          "amount": 189.0,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-01-05",
+          "final_sale": false,
+          "condition_reported": "Stopped working after a month"
+        }
+      ]
+    },
+    {
+      "customer_id": "C008",
+      "name": "Robert Müller",
+      "email": "robert.muller@example.com",
+      "orders": [
+        {
+          "order_id": "1008",
+          "item": "Gaming Laptop Pro",
+          "amount": 1249.99,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-14",
+          "final_sale": false,
+          "condition_reported": "Keyboard has dead keys"
+        }
+      ]
+    },
+    {
+      "customer_id": "C009",
+      "name": "Ananya Reddy",
+      "email": "ananya.reddy@example.com",
+      "orders": [
+        {
+          "order_id": "1009",
+          "item": "4K Television 55 inch",
+          "amount": 749.0,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-08",
+          "final_sale": false,
+          "condition_reported": "Dead pixels on screen"
+        }
+      ]
+    },
+    {
+      "customer_id": "C010",
+      "name": "Liam O'Brien",
+      "email": "liam.obrien@example.com",
+      "orders": [
+        {
+          "order_id": "1010",
+          "item": "Office Chair Ergonomic",
+          "amount": 219.99,
+          "currency": "USD",
+          "status": "Cancelled",
+          "delivery_date": null,
+          "final_sale": false,
+          "condition_reported": "Order was cancelled"
+        }
+      ]
+    },
+    {
+      "customer_id": "C011",
+      "name": "Yuki Tanaka",
+      "email": "yuki.tanaka@example.com",
+      "orders": [
+        {
+          "order_id": "1011",
+          "item": "Coffee Maker Deluxe",
+          "amount": 89.99,
+          "currency": "USD",
+          "status": "Processing",
+          "delivery_date": null,
+          "final_sale": false,
+          "condition_reported": "Not yet shipped"
+        }
+      ]
+    },
+    {
+      "customer_id": "C012",
+      "name": "Grace Mwangi",
+      "email": "grace.mwangi@example.com",
+      "orders": [
+        {
+          "order_id": "1012",
+          "item": "Fitness Tracker Band",
+          "amount": 49.99,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-20",
+          "final_sale": false,
+          "condition_reported": "Strap broke"
+        },
+        {
+          "order_id": "1013",
+          "item": "Premium Yoga Mat (Final Sale)",
+          "amount": 39.99,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-19",
+          "final_sale": true,
+          "condition_reported": "Too thin"
+        }
+      ]
+    },
+    {
+      "customer_id": "C013",
+      "name": "Carlos Mendoza",
+      "email": "carlos.mendoza@example.com",
+      "orders": [
+        {
+          "order_id": "1014",
+          "item": "Drone with Camera",
+          "amount": 899.0,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-16",
+          "final_sale": false,
+          "condition_reported": "Camera does not focus"
+        }
+      ]
+    },
+    {
+      "customer_id": "C014",
+      "name": "Emma Johansson",
+      "email": "emma.johansson@example.com",
+      "orders": [
+        {
+          "order_id": "1015",
+          "item": "Electric Toothbrush",
+          "amount": 69.0,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-21",
+          "final_sale": false,
+          "condition_reported": "Works fine, no issue"
+        }
+      ]
+    },
+    {
+      "customer_id": "C015",
+      "name": "Noah Williams",
+      "email": "noah.williams@example.com",
+      "orders": [
+        {
+          "order_id": "1016",
+          "item": "Mechanical Keyboard RGB",
+          "amount": 129.99,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-17",
+          "final_sale": false,
+          "condition_reported": "Some keys not registering"
+        },
+        {
+          "order_id": "1017",
+          "item": "Curved Monitor 34 inch",
+          "amount": 629.99,
+          "currency": "USD",
+          "status": "Delivered",
+          "delivery_date": "2026-05-13",
+          "final_sale": false,
+          "condition_reported": "Flickering display"
+        }
+      ]
+    }
+  ]
+}
