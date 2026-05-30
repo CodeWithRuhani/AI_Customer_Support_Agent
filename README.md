@@ -106,6 +106,19 @@ frontend/
 
 ---
 
+## Quick Start
+
+1. Clone repository
+2. Copy .env.example to .env
+3. Add API key
+4. Run:
+
+docker compose up --build
+
+5. Open:
+- Frontend: http://localhost:8501
+- Backend Docs: http://localhost:8000/docs
+
 # Local Development Setup
 
 ## 1. Configure Environment Variables
